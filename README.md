@@ -10,7 +10,7 @@ I like working out how people make decisions and building tools that help them c
 
 | Project | My contribution |
 | --- | --- |
-| [PlaceAhead 2050](https://github.com/rongzema44-ui/portfolio#placeahead-2050) | Built a keyboard-accessible view for comparing three suburbs across ten indicators. |
+| [PlaceAhead](https://github.com/rongzema44-ui/portfolio#placeahead) | Built a keyboard-accessible view for comparing three suburbs across ten indicators. |
 | [LoopLocal Melbourne](https://github.com/rongzema44-ui/portfolio#looplocal-melbourne) | Mapped user journeys, designed an event registration form and wrote 16 automated tests. |
 | [Greener AI Infrastructure](https://github.com/rongzema44-ui/portfolio#greener-ai-infrastructure) | Compared Australian and US energy trends using a common baseline, interactive charts and maps. |
 | [Aussie EcoLens](https://github.com/rongzema44-ui/portfolio#aussie-ecolens) | Connected image recognition with a wildlife media library so users could search by photo. |
