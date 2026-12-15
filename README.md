@@ -1,36 +1,28 @@
-# Hi, I'm Rongze Ma 👋
+# Hi, I’m Rongze Ma
 
-**Graduate Software & Cloud Engineer | Frontend Development | Monash MIT, graduating December 2026**
+I’m based in Melbourne and recently completed my Master of Information Technology studies at Monash University. I’m looking for graduate roles and internships in **business analysis and digital product delivery** in Australia.
 
-I have professional experience in IT support and network maintenance, together with hands-on project experience in software development, cloud computing, Android applications and data visualisation.
+I like working out how people make decisions and building tools that help them compare their options. At Monash, I worked on questions ranging from where to live to how to recycle a household item.
 
-🎯 I am seeking graduate and entry-level opportunities in Australia across software engineering, cloud engineering, frontend development and application support, with full-time availability from December 2026.
+[Explore my project portfolio](https://github.com/rongzema44-ui/portfolio) · [LinkedIn](https://www.linkedin.com/in/rongze-ma) · [Email](mailto:rongzema44@gmail.com)
 
-## Technical Skills
+## Selected academic work
 
-- **Languages:** Python, TypeScript, JavaScript, Java, Kotlin and SQL
-- **Frontend & Mobile:** React, Vue 3, Vite, Android and Jetpack Compose
-- **Backend & APIs:** FastAPI and REST APIs
-- **Cloud & DevOps:** AWS, Google Cloud Platform, Firebase, Docker, Kubernetes and Terraform
-- **Data & Quality:** Pandas, NumPy, D3.js, Tableau, Pytest and Locust
-- **Practices:** Git, GitHub, GitLab, Agile, UI design and software testing
+| Project | My contribution |
+| --- | --- |
+| [PlaceAhead 2050](https://github.com/rongzema44-ui/portfolio#placeahead-2050) | Built a keyboard-accessible view for comparing three suburbs across ten indicators. |
+| [LoopLocal Melbourne](https://github.com/rongzema44-ui/portfolio#looplocal-melbourne) | Mapped user journeys, designed an event registration form and wrote 16 automated tests. |
+| [Greener AI Infrastructure](https://github.com/rongzema44-ui/portfolio#greener-ai-infrastructure) | Compared Australian and US energy trends using a common baseline, interactive charts and maps. |
+| [Aussie EcoLens](https://github.com/rongzema44-ui/portfolio#aussie-ecolens) | Connected image recognition with a wildlife media library so users could search by photo. |
+| [RecycleRight](https://github.com/rongzema44-ui/portfolio#recycleright) | Built Android dashboards for recycling habits and resolved a data synchronisation issue. |
 
-## Featured Projects
+## Skills
 
-- **LoopLocal Melbourne (In Progress)** — Vue 3 community recycling platform with searchable waste guidance, event discovery and registration workflows.
-- **SuburbPulse VIC (In Progress)** — Predictive housing and liveability platform; Frontend Developer working with React and a cross-functional six-person team.
-- **Aussie EcoLens** — Multi-cloud serverless wildlife media platform using React, AWS, Google Cloud and Terraform.
-- **RecycleRight** — Android waste-sorting and recycling assistant built with Kotlin, Jetpack Compose and Firebase.
-- **Greener AI Infrastructure** — Interactive data visualisation project using Python, D3.js and Tableau.
-
-➡️ [View my full IT Project Portfolio](https://github.com/rongzema44-ui/portfolio)
+- **Business analysis** · Requirements analysis, process mapping, user stories, wireframes and Figma
+- **Data and reporting** · SQL, Excel, Python, pandas, Tableau and D3.js
+- **Software delivery** · Functional testing, automated tests, technical documentation, Git, Vue and React
 
 ## Education
 
-- **Master of Information Technology**, Monash University — Expected December 2026
-- **Bachelor of Software Engineering**, Anhui Institute of Information Technology — 2022
-
-## Connect with Me
-
-- [LinkedIn](https://www.linkedin.com/in/rongze-ma)
-- [Email](mailto:rongzema44@gmail.com)
+- **Monash University** · Master of Information Technology, course requirements completed in 2026
+- **Anhui Institute of Information Technology** · Bachelor of Engineering in Software Engineering, 2022
